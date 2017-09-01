@@ -1,5 +1,4 @@
-# Wyki python_agenda
-
+##Tareas
 #### En esta wiky, explico que he utilizado para hacer la agenda. Lo siguiente es una explicación de las partes más "complicadas" de las tareas.
 
 **import locale.** Para abrir, leer, y escribir en un archivo importamos
