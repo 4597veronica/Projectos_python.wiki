@@ -359,11 +359,11 @@ De esta manera podemos borrar todos los lunes que tenga la lista. Si no ponemos 
 
 Walk es una función que recorre los directorios del Sistema Operativo y devuelve tres listas.
 
-root: la ruta de archivos y directorios
+**root:** la ruta de archivos y directorios
 
-dirs: los directorios
+**dirs:** los directorios
 
-files: los archivos
+**files:** los archivos
 
 Su modo de funcionar es semejante al del comando tree.
 
@@ -371,4 +371,38 @@ Los tres elementos son obligatorios ponerlos. Aun así podemos hacer que nos mue
 Esta función nos separa los tres elementos para un uso futuro.
 
     for root , dirs, files in os walk (path_to_explore):
-	for name in files:
+        for name in files:
+            print name
+
+
+### Permisos python
+
+Para cambiar los permisos desde python, no podemos usar el chmod de linux.Resum de funcions per arxius i directoris en python
+ 
+Ver permisos
+
+    permissions = stat.S_IMODE ( os.stat (name_path).st_mode )
+    print oct(permissions)
+
+Modificar permisos
+
+    os.chmod(name_path,0770)
+
+Ver la medida en B
+
+    print os.stat(name_path).st_size
+    print os.path.getsize(name_path)
+ 
+Ver fecha (creación, última modificación)
+
+    import os.path, time
+
+Fecha último accéso
+
+    print time.ctime(os.path.getatime(ruta_completa))
+ 
+Fecha última modificació
+
+    print time.ctime(os.path.getmtime(ruta_completa))
+ 
+ 
