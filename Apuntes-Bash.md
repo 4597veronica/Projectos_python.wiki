@@ -4,10 +4,10 @@ Para introducir una variable y que el programa lo lea utilizamos read
 La primera variable es $0, que se refiere al nombre del script.
 La segunda $1 se refiere al primer parámetro introducido
 
-$# Te muestra el número TOTAL de argumentos
-$* Te muestra una lista de los argumentos
-$@ Te muestra una lista de los argumentos
-“${#cadena1}” Para ver la longitud de una cadena
+    $# Te muestra el número TOTAL de argumentos
+    $* Te muestra una lista de los argumentos
+    $@ Te muestra una lista de los argumentos
+    “${#cadena1}” Para ver la longitud de una cadena
 
 Si queremos introducir un comando en una variable lo indicamos así directorio=`pwd`
 
